@@ -1,11 +1,11 @@
-### 0.15.0
+### 0.16.0
 
-_Released 2026 Oct 24_
+_Released 2026 Dec 09_
 
 #### Overview
 
-This release bundles SQLite `3.54.1`.
+This release bundles SQLite `3.55.0`.
 
 #### Improvements
 
-- Updated SQLite to `3.54.1`.
+- Updated SQLite to `3.55.0`.
